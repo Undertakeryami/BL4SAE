@@ -8,4 +8,7 @@ we are studying fundamental interaction of particles called pions and their char
 ### workthrough
 Hehe lemme work you to something really cool :D
 
-- so
+- What are we doing and what is our proposal
+- How are we doing this :D and also what so cool about it
+- The best part of engineering and how do we detect ???
+- Why do people do these things :D
