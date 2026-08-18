@@ -8,5 +8,4 @@ we are studying fundamental interaction of particles called pions and their char
 ### workthrough
 Hehe lemme work you to something really cool :D
 
-so
--
+- so
