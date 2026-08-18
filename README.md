@@ -12,3 +12,5 @@ Hehe lemme work you to something really cool :D
 - How are we doing this :D and also what so cool about it
 - The best part of engineering and how do we detect ???
 - Why do people do these things :D
+
+So lemme get through why we do this :D and then lemme explain more, i will link my HTML + some cooked CSS and JS site so you can view :D
